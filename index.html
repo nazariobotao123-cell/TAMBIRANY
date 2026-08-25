@@ -39,7 +39,7 @@ input,select,textarea{font-family:inherit;}
 ::-webkit-scrollbar{width:9px;height:9px;}
 ::-webkit-scrollbar-thumb{background:var(--slate-300);border-radius:8px;}
 ::-webkit-scrollbar-track{background:transparent;}
-
+ 
 /* --- capulana motif: repeating diamond strip, used as brand signature --- */
 .capulana-strip{
   height:6px;
@@ -53,7 +53,7 @@ input,select,textarea{font-family:inherit;}
   background-image: radial-gradient(var(--slate-300) 1px, transparent 1.4px);
   background-size: 10px 10px;
 }
-
+ 
 /* ============ LAYOUT ============ */
 .app-shell{display:flex; min-height:100vh;}
 .sidebar{
@@ -85,7 +85,7 @@ input,select,textarea{font-family:inherit;}
 .sync-pill{display:flex; align-items:center; gap:6px; margin-top:6px; font-size:11px;}
 .spin{animation:spin 1s linear infinite; display:inline-block;}
 @keyframes spin{to{transform:rotate(360deg);}}
-
+ 
 .main-col{flex:1; min-width:0; margin-left:264px; display:flex; flex-direction:column;}
 .topbar{
   display:flex; align-items:center; justify-content:space-between; gap:12px;
@@ -101,7 +101,7 @@ input,select,textarea{font-family:inherit;}
 .user-role{font-size:10.5px; color:var(--slate-500);}
 .logout-btn{background:none;border:none;color:var(--slate-400); padding:6px; border-radius:999px;}
 .logout-btn:hover{color:var(--rose); background:var(--rose-soft);}
-
+ 
 .content{flex:1; padding:26px 28px 60px; max-width:1440px; width:100%; margin:0 auto;}
 @media (max-width:900px){
   .sidebar{transform:translateX(-100%);}
@@ -113,13 +113,13 @@ input,select,textarea{font-family:inherit;}
 }
 .overlay{position:fixed; inset:0; background:rgba(15,23,42,.5); z-index:35; display:none;}
 .overlay.show{display:block;}
-
+ 
 /* ============ TYPO ============ */
 h1.page-title{font-family:var(--font-display); font-size:23px; font-weight:700; color:var(--navy); margin:0;}
 .page-desc{color:var(--slate-500); font-size:13.5px; margin-top:3px;}
 .section-label{font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.09em; color:var(--slate-400);}
 .mono{font-family:var(--font-mono); font-variant-numeric:tabular-nums;}
-
+ 
 /* ============ GRID / CARDS ============ */
 .grid{display:grid; gap:16px;}
 .g-2{grid-template-columns:repeat(2,1fr);}
@@ -127,11 +127,11 @@ h1.page-title{font-family:var(--font-display); font-size:23px; font-weight:700; 
 .g-4{grid-template-columns:repeat(4,1fr);}
 @media (max-width:900px){.g-2,.g-3,.g-4{grid-template-columns:repeat(2,1fr);}}
 @media (max-width:560px){.g-2,.g-3,.g-4{grid-template-columns:1fr;}}
-
+ 
 .card{background:#fff; border:1px solid var(--slate-200); border-radius:var(--radius); box-shadow:var(--shadow-sm);}
 .card-pad{padding:20px;}
 .card-title{font-weight:700; font-size:13.5px; color:var(--slate-800); margin-bottom:14px; display:flex; align-items:center; gap:8px;}
-
+ 
 .stat-card{border-radius:var(--radius); padding:18px 20px; display:flex; flex-direction:column; gap:8px; box-shadow:var(--shadow-sm); position:relative; overflow:hidden;}
 .stat-card.tone-navy{background:linear-gradient(155deg,var(--navy) 0%, var(--navy-3) 100%); color:#fff;}
 .stat-card.tone-indigo{background:linear-gradient(155deg,var(--indigo) 0%, var(--indigo-2) 100%); color:#fff;}
@@ -141,7 +141,7 @@ h1.page-title{font-family:var(--font-display); font-size:23px; font-weight:700; 
 .stat-value{font-family:var(--font-display); font-size:23px; font-weight:700; font-variant-numeric:tabular-nums;}
 .stat-sub{font-size:11.5px; opacity:.68;}
 .stat-icon{position:absolute; right:14px; top:14px; opacity:.35;}
-
+ 
 /* ============ BUTTONS ============ */
 .btn{display:inline-flex; align-items:center; gap:7px; font-size:13px; font-weight:700; padding:9px 15px; border-radius:9px; border:1px solid transparent; white-space:nowrap;}
 .btn-primary{background:var(--indigo); color:#fff;} .btn-primary:hover{background:var(--indigo-2);}
@@ -157,7 +157,7 @@ h1.page-title{font-family:var(--font-display); font-size:23px; font-weight:700; 
 .btn-icon.danger:hover{background:var(--rose-soft); color:var(--rose);}
 .btn:disabled{opacity:.4; cursor:not-allowed;}
 .btn-block{width:100%; justify-content:center;}
-
+ 
 /* ============ BADGES ============ */
 .badge{display:inline-flex; align-items:center; gap:4px; padding:3px 9px; border-radius:999px; font-size:11px; font-weight:700;}
 .badge-slate{background:var(--slate-100); color:var(--slate-600);}
@@ -167,7 +167,7 @@ h1.page-title{font-family:var(--font-display); font-size:23px; font-weight:700; 
 .badge-indigo{background:var(--indigo-soft); color:var(--indigo-2);}
 .badge-navy{background:var(--navy); color:#fff;}
 .badge-ochre{background:var(--ochre-soft); color:var(--ochre);}
-
+ 
 /* ============ FORMS ============ */
 .field{display:flex; flex-direction:column; gap:5px;}
 .field-label{font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--slate-500);}
@@ -177,7 +177,7 @@ h1.page-title{font-family:var(--font-display); font-size:23px; font-weight:700; 
 .input:focus{outline:none; border-color:var(--indigo); box-shadow:0 0 0 3px rgba(67,56,202,.14);}
 textarea.input{resize:vertical;}
 .hint{font-size:11px; color:var(--slate-400);}
-
+ 
 /* ============ TABLE ============ */
 .table-wrap{overflow-x:auto;}
 table.data{width:100%; border-collapse:collapse; font-size:13px;}
@@ -189,12 +189,12 @@ table.data tbody td{padding:11px 14px; border-bottom:1px solid var(--slate-100);
 table.data tbody tr:hover{background:var(--slate-50);}
 .cell-strong{font-weight:700; color:var(--slate-800);}
 .cell-sub{font-size:11px; color:var(--slate-400);}
-
+ 
 /* ============ TABS ============ */
 .tabs{display:flex; gap:2px; border-bottom:1px solid var(--slate-200); margin-bottom:18px; overflow-x:auto;}
 .tab-btn{padding:9px 13px; font-size:12px; font-weight:700; color:var(--slate-400); background:none; border:none; border-bottom:2px solid transparent; white-space:nowrap;}
 .tab-btn.active{color:var(--indigo); border-color:var(--indigo);}
-
+ 
 /* ============ MODAL ============ */
 .modal-overlay{position:fixed; inset:0; background:rgba(15,23,42,.58); z-index:60; display:flex; align-items:flex-start; justify-content:center; padding:24px 14px; overflow-y:auto;}
 .modal-overlay.hidden{display:none;}
@@ -205,13 +205,13 @@ table.data tbody tr:hover{background:var(--slate-50);}
 .modal-body{padding:20px; max-height:76vh; overflow-y:auto;}
 .modal-close{background:none; border:none; color:var(--slate-400); padding:4px;}
 .modal-close:hover{color:var(--slate-800);}
-
+ 
 /* ============ EMPTY STATE ============ */
 .empty{display:flex; flex-direction:column; align-items:center; justify-content:center; padding:52px 20px; text-align:center; color:var(--slate-400);}
 .empty svg{opacity:.5; margin-bottom:10px;}
 .empty .t{font-weight:700; color:var(--slate-500); font-size:13.5px;}
 .empty .s{font-size:12px; margin-top:4px; max-width:320px;}
-
+ 
 /* ============ CHARTS (pure CSS) ============ */
 .donut-wrap{display:flex; align-items:center; gap:20px; flex-wrap:wrap;}
 .donut{width:140px;height:140px; border-radius:50%; position:relative; flex-shrink:0;}
@@ -221,7 +221,7 @@ table.data tbody tr:hover{background:var(--slate-50);}
 .legend-dot{width:9px;height:9px;border-radius:50%; flex-shrink:0;}
 .legend-label{color:var(--slate-600); flex:1;}
 .legend-val{font-weight:700; color:var(--slate-800);}
-
+ 
 .bars{display:flex; align-items:flex-end; gap:14px; height:180px; padding-top:10px;}
 .bar-col{flex:1; display:flex; flex-direction:column; align-items:center; gap:6px; height:100%; justify-content:flex-end;}
 .bar-shape{width:100%; max-width:38px; border-radius:6px 6px 2px 2px; position:relative; transition:height .3s;}
@@ -232,12 +232,12 @@ table.data tbody tr:hover{background:var(--slate-50);}
 .hbar-track{flex:1; background:var(--slate-100); border-radius:6px; height:16px; overflow:hidden;}
 .hbar-fill{height:100%; border-radius:6px;}
 .hbar-val{font-size:11px; font-weight:700; color:var(--slate-700); width:88px; text-align:right; font-family:var(--font-mono);}
-
+ 
 .grouped-bars{display:flex; align-items:flex-end; gap:16px; height:170px;}
 .gb-col{flex:1; display:flex; flex-direction:column; align-items:center; gap:6px;}
 .gb-pair{display:flex; align-items:flex-end; gap:3px; height:130px;}
 .gb-bar{width:14px; border-radius:4px 4px 1px 1px;}
-
+ 
 /* ============ LOGIN ============ */
 .login-screen{min-height:100vh; display:flex; align-items:center; justify-content:center; background:
   radial-gradient(1200px 600px at 10% -10%, #1a2740 0%, var(--navy) 55%, #060a14 100%);
@@ -252,7 +252,7 @@ table.data tbody tr:hover{background:var(--slate-50);}
 .user-pick-avatar{width:36px;height:36px;border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700; color:#fff; font-size:13px; flex-shrink:0;}
 .login-error{background:var(--rose-soft); color:var(--rose); font-size:12.5px; font-weight:600; padding:9px 12px; border-radius:8px; margin-bottom:14px; display:none;}
 .login-error.show{display:block;}
-
+ 
 /* ============ RECEIPT / CONTRACT ============ */
 .doc-letterhead{text-align:center; padding-bottom:14px; margin-bottom:16px; border-bottom:2px solid var(--navy);}
 .doc-inst{font-family:var(--font-display); font-weight:700; font-size:16px; color:var(--navy);}
@@ -265,7 +265,7 @@ table.data tbody tr:hover{background:var(--slate-50);}
 .sig-line{border-top:1px solid var(--slate-400); margin-bottom:6px; padding-top:6px;}
 .sig-name{font-size:11.5px; font-weight:700; color:var(--slate-700);}
 .sig-role{font-size:10px; color:var(--slate-400);}
-
+ 
 @media print{
   body *{visibility:hidden;}
   #print-root, #print-root *{visibility:visible;}
@@ -282,42 +282,135 @@ table.data tbody tr:hover{background:var(--slate-50);}
    TAMBIRANY MICROCRÉDITO — APLICAÇÃO (JS puro, ficheiro único)
    ============================================================ */
 "use strict";
-
-/* ================= COMPATIBILIDADE DE ARMAZENAMENTO =================
-   Dentro do Claude, window.storage já existe (base de dados online/partilhada).
-   Se o ficheiro for aberto fora desse ambiente, criamos um substituto local
-   baseado em localStorage, para que a aplicação continue 100% funcional. */
+ 
+/* ================================================================
+   SINCRONIZAÇÃO ENTRE DISPOSITIVOS (fora do ambiente Claude)
+   ================================================================
+   Dentro do Claude, window.storage já existe e é online/partilhado
+   automaticamente — nada a fazer.
+ 
+   Fora do Claude (ex: GitHub Pages, servidor próprio), para que TODOS
+   os dispositivos vejam os MESMOS dados em tempo real, é preciso ligar
+   este ficheiro a uma pequena base de dados na nuvem, gratuita:
+ 
+   PASSO A PASSO (5 minutos, sem programação):
+   1. Aceda a https://jsonbin.io e crie uma conta gratuita.
+   2. Clique em "Create Bin", cole o conteúdo {} e grave.
+   3. Copie o "Bin ID" (aparece no URL/painel do bin).
+   4. Vá a "API Keys" no seu perfil e copie a "X-Master-Key".
+   5. Cole os dois valores abaixo, em SYNC_CONFIG (binId e apiKey).
+   6. Grave este ficheiro e volte a publicar no GitHub Pages.
+   7. Abra o link em qualquer telemóvel/computador — os dados passam
+      a ser os mesmos em todos, e atualizam-se sozinhos a cada ~8s.
+ 
+   Sem estes dois valores preenchidos, a aplicação funciona na mesma,
+   mas cada dispositivo guarda os seus próprios dados (modo local).
+   ================================================================ */
+/* ################################################################
+   ##  PROCURE "SYNC_CONFIG" (Ctrl+F ou Cmd+F) PARA ENCONTRAR AQUI  ##
+   ################################################################ */
+const SYNC_CONFIG = {
+  binId: "6a8d7442da38895dfe0e449b",   // COLOQUE_AQUI_O_BIN_ID
+  apiKey: "$2a$10$KObFbOetJdr7yr38BtoYoedfVQB2AJNU3niPQ1kGHXmwfhlyvOHXu",  // COLOQUE_AQUI_A_CHAVE
+};
+ 
+let SYNC_MODE = "claude";   // "claude" | "cloud" | "local"
+let SYNC_ERROR = null;
+ 
+function hasCloudConfig(){ return !!(SYNC_CONFIG.binId && SYNC_CONFIG.binId.trim() && SYNC_CONFIG.apiKey && SYNC_CONFIG.apiKey.trim()); }
+ 
 if(!window.storage){
-  window.storage = {
-    async get(key, shared){
-      try{ const v = localStorage.getItem("thb_"+(shared?"shared_":"local_")+key); return v!==null ? {key,value:v,shared:!!shared} : null; }
-      catch(e){ return null; }
-    },
-    async set(key, value, shared){
-      try{ localStorage.setItem("thb_"+(shared?"shared_":"local_")+key, value); return {key,value,shared:!!shared}; }
-      catch(e){ return null; }
-    },
-    async delete(key, shared){
-      try{ localStorage.removeItem("thb_"+(shared?"shared_":"local_")+key); return {key,deleted:true,shared:!!shared}; }
-      catch(e){ return null; }
-    },
-    async list(prefix, shared){
-      try{
-        const pfx = "thb_"+(shared?"shared_":"local_")+(prefix||"");
-        const keys=[];
-        for(let i=0;i<localStorage.length;i++){ const k=localStorage.key(i); if(k && k.indexOf(pfx)===0) keys.push(k.slice(("thb_"+(shared?"shared_":"local_")).length)); }
-        return {keys, prefix, shared:!!shared};
-      }catch(e){ return null; }
-    },
-  };
+  if(hasCloudConfig()){
+    SYNC_MODE = "cloud";
+    const JSONBIN_BASE = "https://api.jsonbin.io/v3/b/" + SYNC_CONFIG.binId.trim();
+ 
+    async function jsonbinRead(){
+      const res = await fetch(JSONBIN_BASE + "/latest", {
+        headers: { "X-Master-Key": SYNC_CONFIG.apiKey.trim(), "X-Bin-Meta": "false" },
+      });
+      if(!res.ok) throw new Error("Leitura falhou (HTTP "+res.status+")");
+      return await res.json();
+    }
+    async function jsonbinWrite(record){
+      const res = await fetch(JSONBIN_BASE, {
+        method: "PUT",
+        headers: { "X-Master-Key": SYNC_CONFIG.apiKey.trim(), "Content-Type": "application/json" },
+        body: JSON.stringify(record),
+      });
+      if(!res.ok) throw new Error("Gravação falhou (HTTP "+res.status+")");
+      return await res.json();
+    }
+ 
+    window.storage = {
+      async get(key, shared){
+        try{
+          const record = await jsonbinRead();
+          const val = record ? record[key] : undefined;
+          SYNC_ERROR = null;
+          return (val!==undefined && val!==null) ? {key, value:val, shared:!!shared} : null;
+        }catch(e){ SYNC_ERROR = "Sem ligação à nuvem"; console.error("Cloud sync (get):", e); throw e; }
+      },
+      async set(key, value, shared){
+        try{
+          let record = {};
+          try{ record = (await jsonbinRead()) || {}; }catch(e){ record = {}; }
+          record[key] = value;
+          record._updatedAt = new Date().toISOString();
+          await jsonbinWrite(record);
+          SYNC_ERROR = null;
+          return {key, value, shared:!!shared};
+        }catch(e){ SYNC_ERROR = "Sem ligação à nuvem"; console.error("Cloud sync (set):", e); throw e; }
+      },
+      async delete(key, shared){
+        try{
+          const record = (await jsonbinRead()) || {};
+          delete record[key];
+          await jsonbinWrite(record);
+          return {key, deleted:true, shared:!!shared};
+        }catch(e){ console.error("Cloud sync (delete):", e); return null; }
+      },
+      async list(prefix, shared){
+        try{
+          const record = (await jsonbinRead()) || {};
+          const keys = Object.keys(record).filter(k=>!prefix || k.indexOf(prefix)===0);
+          return {keys, prefix, shared:!!shared};
+        }catch(e){ return null; }
+      },
+    };
+  } else {
+    SYNC_MODE = "local";
+    window.storage = {
+      async get(key, shared){
+        try{ const v = localStorage.getItem("thb_"+(shared?"shared_":"local_")+key); return v!==null ? {key,value:v,shared:!!shared} : null; }
+        catch(e){ return null; }
+      },
+      async set(key, value, shared){
+        try{ localStorage.setItem("thb_"+(shared?"shared_":"local_")+key, value); return {key,value,shared:!!shared}; }
+        catch(e){ return null; }
+      },
+      async delete(key, shared){
+        try{ localStorage.removeItem("thb_"+(shared?"shared_":"local_")+key); return {key,deleted:true,shared:!!shared}; }
+        catch(e){ return null; }
+      },
+      async list(prefix, shared){
+        try{
+          const pfx = "thb_"+(shared?"shared_":"local_")+(prefix||"");
+          const keys=[];
+          for(let i=0;i<localStorage.length;i++){ const k=localStorage.key(i); if(k && k.indexOf(pfx)===0) keys.push(k.slice(("thb_"+(shared?"shared_":"local_")).length)); }
+          return {keys, prefix, shared:!!shared};
+        }catch(e){ return null; }
+      },
+    };
+  }
 }
-
+ 
+ 
 /* ================= CONSTANTES ================= */
 const INSTITUICAO = "TAMBIRANY MICROCRÉDITO";
 const INSTITUICAO_FULL = "TAMBIRANY MICROCRÉDITO, SOCIEDADE UNIPESSOAL LDA";
 const LOCALIZACAO = "Nampula, Moçambique";
 const NUIT_INST = "400-712-XXX";
-
+ 
 const PROVINCIAS = ["Nampula","Maputo Cidade","Maputo Província","Gaza","Inhambane","Sofala","Manica","Tete","Zambézia","Cabo Delgado","Niassa"];
 const BAIRROS_NAMPULA = ["Muhala","Napipine","Natikiri","Muahivire","Carrupeia","Fé em Deus","Namutequeliua","Marrere"];
 const SETORES = ["Comércio Geral","Capulanas","Agricultura/Hortifrúti","Oficinas","Restauração","Serviços","Transporte","Construção","Pesca","Outro"];
@@ -326,7 +419,7 @@ const OCUPACOES = ["Conta Própria / Informal","Empresário Formal","Empregado P
 const CATEGORIAS_DESPESA = ["Salários","Comissões","Aluguer de Agência","Energia (EDM/Credelec)","Internet/Fibra","Transporte de Cobrança","Impostos","Manutenção","Outras Despesas"];
 const MULTA_DIARIA = 0.005;
 const TAXA_PADRAO = 30;
-
+ 
 const CONTAS_INICIAIS = [
   { id:"acc-bim", nome:"Millennium BIM", tipo:"Conta Principal", saldo:0, tipoIcon:"banco" },
   { id:"acc-bci", nome:"BCI", tipo:"Conta Operacional", saldo:0, tipoIcon:"banco" },
@@ -335,17 +428,17 @@ const CONTAS_INICIAIS = [
   { id:"acc-emola", nome:"e-Mola Empresarial", tipo:"Movitel", saldo:0, tipoIcon:"movel" },
   { id:"acc-caixa", nome:"Caixa Físico", tipo:"Cofre Central (Espécie)", saldo:0, tipoIcon:"caixa" },
 ];
-
+ 
 const USERS = [
   { id:"armando", nome:"Armando Botão", cargo:"Administrador Geral", papel:"ADMIN", senha:"admin123", cor:"#4338ca", iniciais:"AB" },
   { id:"adamo", nome:"Adamo Tomás", cargo:"Administrador Financeiro", papel:"ADMIN", senha:"admin123", cor:"#0891b2", iniciais:"AT" },
   { id:"operador", nome:"Operador", cargo:"Operador de Crédito", papel:"OPERADOR", senha:"operador123", cor:"#059669", iniciais:"OP" },
 ];
-
+ 
 const FAIXA_COLOR = { A:"#059669", B:"#0891b2", C:"#d97706", D:"#ea580c", E:"#e11d48" };
 const STATUS_LABEL = { EM_ANALISE:"Em Análise", APROVADO:"Aprovado", ATIVO:"Ativo", LIQUIDADO:"Liquidado", INADIMPLENTE:"Inadimplente" };
 const STATUS_TONE  = { EM_ANALISE:"amber", APROVADO:"indigo", ATIVO:"emerald", LIQUIDADO:"slate", INADIMPLENTE:"rose" };
-
+ 
 /* ================= UTILITÁRIOS ================= */
 function formatMT(v){
   const n = Number(v)||0;
@@ -373,7 +466,7 @@ function escapeHtml(str){
 }
 function esc(s){ return escapeHtml(s); }
 function clamp(n,min,max){ return Math.max(min,Math.min(max,n)); }
-
+ 
 /* ================= ÍCONES (SVG simples, sem dependências) ================= */
 const ICONS = {
   dashboard: '<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>',
@@ -421,7 +514,7 @@ function Icon(name, size, extra){
   const s = size||18;
   return '<svg width="'+s+'" height="'+s+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" '+(extra||"")+'>'+(ICONS[name]||"")+'</svg>';
 }
-
+ 
 /* ================= MOTOR DE AMORTIZAÇÃO ================= */
 function generateSchedule(opts){
   const principal = Number(opts.principal)||0;
@@ -430,7 +523,7 @@ function generateSchedule(opts){
   const sistema = opts.sistema||"PRICE";
   const start = opts.dataDesembolso ? new Date(opts.dataDesembolso) : new Date();
   const parcelas = [];
-
+ 
   if(sistema === "PRICE"){
     const pmt = i===0 ? principal/n : (principal*i)/(1-Math.pow(1+i,-n));
     let saldo = principal;
@@ -477,46 +570,46 @@ function generateSchedule(opts){
   }
   return parcelas;
 }
-
+ 
 function calcularScore(client){
   const renda = Number(client.rendaMensal)||0;
   const despesas = Number(client.despesas)||0;
   const tempoAtividade = Number(client.tempoAtividade)||0;
   const temFiador = !!(client.fiadorNome && client.fiadorNome.trim());
   const temGarantias = !!(client.garantias && client.garantias.trim());
-
+ 
   let score = 500;
   const comprometimento = renda>0 ? despesas/renda : 1;
   if(comprometimento<=0.4) score += 200;
   else if(comprometimento<=0.6) score += 100;
   else if(comprometimento<=0.8) score += 30;
   else score -= 50;
-
+ 
   score += Math.min(150, (tempoAtividade/24)*150);
   if(temFiador) score += 100;
   if(temGarantias) score += 50;
   score = clamp(Math.round(score), 0, 1000);
-
+ 
   let faixa="E", mult=1;
   if(score>=800){faixa="A"; mult=6;}
   else if(score>=650){faixa="B"; mult=4;}
   else if(score>=500){faixa="C"; mult=3;}
   else if(score>=350){faixa="D"; mult=2;}
-
+ 
   const limiteRecomendado = Math.min(500000, Math.round((renda||3000)*mult));
   return {score, faixa, limiteRecomendado};
 }
-
+ 
 /* ================= ESTADO GLOBAL ================= */
 const STORAGE_KEY = "tambirany:data";
-
+ 
 function defaultData(){
   return {
     clients: [], loans: [], accounts: CONTAS_INICIAIS.map(a=>({...a})),
     transactions: [], auditLog: [],
   };
 }
-
+ 
 const St = {
   data: null,          // dados institucionais partilhados (window.storage shared)
   session: null,       // utilizador com sessão iniciada (não persistido)
@@ -531,7 +624,7 @@ const St = {
     focusClientId: null,
   },
 };
-
+ 
 let saveTimer = null;
 function scheduleSave(){
   St.syncing = true;
@@ -540,6 +633,7 @@ function scheduleSave(){
   saveTimer = setTimeout(async () => {
     try{
       await window.storage.set(STORAGE_KEY, JSON.stringify(St.data), true);
+      SYNC_ERROR = null;
     }catch(e){ console.error("Erro ao guardar dados:", e); }
     finally{ St.syncing = false; renderSyncPill(); }
   }, 450);
@@ -547,11 +641,50 @@ function scheduleSave(){
 function renderSyncPill(){
   const el = document.getElementById("syncPill");
   if(!el) return;
-  el.innerHTML = St.syncing
-    ? Icon("loader",12,'class="spin"') + " a sincronizar…"
-    : Icon("check",12) + " dados online atualizados";
+  if(SYNC_MODE === "claude"){
+    el.innerHTML = St.syncing
+      ? Icon("loader",12,'class="spin"') + " a sincronizar…"
+      : Icon("check",12) + " dados online atualizados";
+  } else if(SYNC_MODE === "cloud"){
+    if(SYNC_ERROR) el.innerHTML = '<span style="color:#fca5a5">'+Icon("alert",12)+' '+esc(SYNC_ERROR)+'</span>';
+    else el.innerHTML = St.syncing
+      ? Icon("loader",12,'class="spin"') + " a sincronizar na nuvem…"
+      : Icon("check",12) + " sincronizado entre dispositivos";
+  } else {
+    el.innerHTML = '<span style="color:#fbbf24">'+Icon("alert",12)+' modo local (não sincronizado)</span>';
+  }
 }
-
+ 
+/* --- sincronização em segundo plano (modo "cloud") --- */
+function anyModalOpen(){
+  const u = St.ui;
+  return !!(u.clientModalOpen || u.clientViewId || u.creditModalOpen || u.contractLoanId || u.disburseLoanId || u.tesModal || u.receiptData);
+}
+async function pullRemoteData(force){
+  if(SYNC_MODE !== "cloud") return;
+  if(!force && anyModalOpen()) return; // não interromper edição em curso
+  try{
+    const res = await window.storage.get(STORAGE_KEY, true);
+    SYNC_ERROR = null;
+    if(res && res.value){
+      const incoming = res.value;
+      const current = JSON.stringify(St.data);
+      if(incoming !== current){
+        St.data = JSON.parse(incoming);
+        if(St.session) renderPage();
+      }
+    }
+  }catch(e){
+    SYNC_ERROR = "Sem ligação à nuvem";
+  }
+  renderSyncPill();
+}
+function startCloudSync(){
+  if(SYNC_MODE !== "cloud") return;
+  setInterval(()=>pullRemoteData(false), 8000);
+  window.addEventListener("focus", ()=>pullRemoteData(false));
+}
+ 
 async function loadData(){
   try{
     const res = await window.storage.get(STORAGE_KEY, true);
@@ -561,12 +694,12 @@ async function loadData(){
   }
   St.loading = false;
 }
-
+ 
 function mutate(fn){
   fn(St.data);
   scheduleSave();
 }
-
+ 
 function logAction(acao, detalhes){
   mutate(d => {
     d.auditLog = d.auditLog || [];
@@ -578,7 +711,7 @@ function logAction(acao, detalhes){
     if(d.auditLog.length>500) d.auditLog.length = 500;
   });
 }
-
+ 
 /* ================= PERMISSÕES ================= */
 function isAdmin(){ return St.session && St.session.papel === "ADMIN"; }
 function can(action){
@@ -589,20 +722,20 @@ function can(action){
     "payment.register","treasury.view","reports.view","reports.export"];
   return allowed.includes(action);
 }
-
+ 
 /* ================= HELPERS DE UI ================= */
 function badge(text, tone){ return '<span class="badge badge-'+(tone||"slate")+'">'+esc(text)+'</span>'; }
-
+ 
 function emptyState(icon, title, sub){
   return '<div class="empty">'+Icon(icon,34)+'<div class="t">'+esc(title)+'</div>'+(sub?'<div class="s">'+esc(sub)+'</div>':'')+'</div>';
 }
-
+ 
 function field(label, inner, span2){
   return '<label class="field" style="'+(span2?"grid-column:span 2":"")+'"><span class="field-label">'+esc(label)+'</span>'+inner+'</label>';
 }
-
+ 
 const CHART_COLORS = ["#4338ca","#059669","#d97706","#0891b2","#e11d48","#64748b","#7c3aed","#0d9488","#b45309"];
-
+ 
 function donutChart(items){
   // items: [{label, value, color}]
   const total = items.reduce((s,it)=>s+it.value,0);
@@ -620,7 +753,7 @@ function donutChart(items){
   }).join("");
   return '<div class="donut-wrap"><div class="donut" style="background:conic-gradient('+stops+')"></div><div class="donut-legend">'+legend+'</div></div>';
 }
-
+ 
 function vBarChart(items, formatter){
   const max = Math.max(1, ...items.map(it=>it.value));
   const fmt = formatter || (v=>v);
@@ -631,7 +764,7 @@ function vBarChart(items, formatter){
   }).join("");
   return '<div class="bars">'+bars+'</div>';
 }
-
+ 
 function hBarChart(items, formatter){
   const max = Math.max(1, ...items.map(it=>it.value));
   const fmt = formatter || (v=>v);
@@ -641,7 +774,7 @@ function hBarChart(items, formatter){
     return '<div class="hbar-row"><span class="hbar-label">'+esc(it.label)+'</span><div class="hbar-track"><div class="hbar-fill" style="width:'+w+'%;background:'+color+'"></div></div><span class="hbar-val">'+fmt(it.value)+'</span></div>';
   }).join("");
 }
-
+ 
 function groupedBarChart(labels, seriesA, seriesB, nameA, nameB, formatter){
   const max = Math.max(1, ...seriesA, ...seriesB);
   const fmt = formatter || (v=>v);
@@ -658,7 +791,7 @@ function groupedBarChart(labels, seriesA, seriesB, nameA, nameB, formatter){
     '<span><span style="display:inline-block;width:8px;height:8px;border-radius:2px;background:'+CHART_COLORS[1]+';margin-right:5px;"></span>'+esc(nameB)+'</span>'+
     '</div><div class="grouped-bars">'+cols+'</div>';
 }
-
+ 
 function downloadCSV(content, filename){
   const blob = new Blob(["\uFEFF"+content], {type:"text/csv;charset=utf-8;"});
   const url = URL.createObjectURL(blob);
@@ -666,14 +799,14 @@ function downloadCSV(content, filename){
   a.href = url; a.download = filename; document.body.appendChild(a); a.click();
   document.body.removeChild(a); URL.revokeObjectURL(url);
 }
-
+ 
 function printHtml(innerHtml){
   const root = document.getElementById("print-root");
   root.innerHTML = innerHtml;
   root.style.display = "block";
   setTimeout(()=>{ window.print(); root.style.display="none"; }, 50);
 }
-
+ 
 /* ================= LOGIN ================= */
 function renderLogin(){
   const sel = St.ui.loginSelected;
@@ -686,7 +819,12 @@ function renderLogin(){
       (isSel?'<span style="margin-left:auto;color:var(--indigo)">'+Icon("check",16)+'</span>':'')+
       '</button>';
   }).join("");
-
+ 
+  const syncNotice = SYNC_MODE==="local" ? '<div style="background:#fffbeb;border:1px solid #fde68a;color:#92400e;font-size:11.5px;padding:9px 12px;border-radius:8px;margin-bottom:14px;line-height:1.5;">'+
+      Icon("alert",13)+' <strong>Sincronização não configurada.</strong> Os dados ficam apenas neste dispositivo. Para partilhar os mesmos dados entre vários aparelhos, configure o SYNC_CONFIG no início do ficheiro (ver instruções nos comentários do código).</div>'
+    : SYNC_MODE==="cloud" ? '<div style="background:var(--emerald-soft);border:1px solid #a7f3d0;color:var(--emerald-2);font-size:11.5px;padding:9px 12px;border-radius:8px;margin-bottom:14px;">'+Icon("check",13)+' Sincronização na nuvem ativa — os dados são partilhados entre todos os dispositivos.</div>'
+    : '';
+ 
   return '<div class="login-screen"><div class="login-card">'+
     '<div class="login-brand">'+
       '<div style="width:56px;height:56px;border-radius:14px;background:linear-gradient(135deg,var(--emerald),var(--emerald-2));display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:700;font-size:26px;margin:0 auto 12px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.18)">T</div>'+
@@ -695,6 +833,7 @@ function renderLogin(){
     '</div>'+
     '<div class="capulana-strip"></div>'+
     '<div class="login-body">'+
+      syncNotice+
       '<div class="section-label" style="margin-bottom:10px;">Selecione o seu utilizador</div>'+
       '<div class="user-pick">'+userCards+'</div>'+
       '<div id="loginErrorBox" class="login-error'+(St.ui.loginError?" show":"")+'">'+esc(St.ui.loginError)+'</div>'+
@@ -707,7 +846,7 @@ function renderLogin(){
     '</div>'+
   '</div></div>';
 }
-
+ 
 /* ================= NAVEGAÇÃO / SHELL ================= */
 const NAV = [
   {id:"dashboard", label:"Painel de Controlo", icon:"dashboard"},
@@ -718,7 +857,7 @@ const NAV = [
   {id:"relatorios", label:"Relatórios", icon:"chart"},
   {id:"auditoria", label:"Auditoria", icon:"shield", adminOnly:true},
 ];
-
+ 
 const PAGE_TITLES = {
   dashboard:["Painel de Controlo","Visão executiva da carteira de crédito da Tambirany."],
   clientes:["Gestão de Clientes","Ficha 360° com scoring automático de crédito."],
@@ -728,16 +867,16 @@ const PAGE_TITLES = {
   relatorios:["Relatórios & Exportação","Resumo executivo consolidado e exportação de dados."],
   auditoria:["Segurança & Auditoria","Registo imutável de todas as ações realizadas no sistema."],
 };
-
+ 
 function renderShell(){
   const navItems = NAV.filter(n => !(n.adminOnly && !isAdmin())).map(n=>{
     const active = St.ui.page===n.id;
     return '<button class="nav-item'+(active?" active":"")+'" onclick="App.goTo(\''+n.id+'\')">'+Icon(n.icon,17)+'<span>'+esc(n.label)+'</span></button>';
   }).join("");
-
+ 
   const u = St.session;
   const title = PAGE_TITLES[St.ui.page] || ["",""];
-
+ 
   return ''+
   '<div class="overlay'+(St.ui.sidebarOpen?" show":"")+'" onclick="App.toggleSidebar(false)"></div>'+
   '<div class="app-shell">'+
@@ -750,6 +889,7 @@ function renderShell(){
       '<nav class="sidebar-nav">'+navItems+'</nav>'+
       '<div class="sidebar-footer">'+esc(LOCALIZACAO)+
         '<div id="syncPill" class="sync-pill">'+Icon("check",12)+' dados online atualizados</div>'+
+        (SYNC_MODE!=="claude" ? '<button onclick="App.syncNow()" style="margin-top:6px;background:none;border:1px solid rgba(255,255,255,.18);color:rgba(255,255,255,.65);font-size:10.5px;padding:4px 8px;border-radius:6px;display:flex;align-items:center;gap:5px;">'+Icon("swap",11)+' Sincronizar agora</button>' : '')+
       '</div>'+
     '</aside>'+
     '<div class="main-col">'+
@@ -769,11 +909,11 @@ function renderShell(){
   '</div>'+
   renderModalsRoot();
 }
-
+ 
 function renderModalsRoot(){
   return '<div id="modalsRoot"></div>';
 }
-
+ 
 /* ================= MASTER RENDER ================= */
 function render(){
   const app = document.getElementById("app");
@@ -790,7 +930,7 @@ function render(){
   app.innerHTML = renderShell();
   renderPage();
 }
-
+ 
 function renderPage(){
   const el = document.getElementById("pageContent");
   if(!el) return;
@@ -805,7 +945,7 @@ function renderPage(){
     default: el.innerHTML = renderDashboard();
   }
 }
-
+ 
 /* ================= DASHBOARD ================= */
 function renderDashboard(){
   const d = St.data;
@@ -813,7 +953,7 @@ function renderDashboard(){
   const carteiraAtiva = d.loans.filter(l=>l.status==="ATIVO");
   const saldoCarteira = carteiraAtiva.reduce((s,l)=>s+l.parcelas.filter(p=>!p.pago).reduce((a,p)=>a+p.valorTotal,0),0);
   const desembolsadoMes = d.loans.filter(l=>l.dataDesembolso && new Date(l.dataDesembolso).getMonth()===now.getMonth() && new Date(l.dataDesembolso).getFullYear()===now.getFullYear()).reduce((s,l)=>s+l.valor,0);
-
+ 
   function parAtDays(days){
     let emAtraso=0, total=0;
     carteiraAtiva.forEach(l=>{
@@ -827,10 +967,10 @@ function renderDashboard(){
   const par30=parAtDays(30), par60=parAtDays(60), par90=parAtDays(90);
   const inadimplentes = d.loans.filter(l=>l.status==="INADIMPLENTE").length;
   const taxaInad = d.loans.length ? (inadimplentes/d.loans.length*100) : 0;
-
+ 
   const receitaJuros = d.transactions.filter(t=>t.categoria==="Juros de Crédito").reduce((s,t)=>s+t.valor,0);
   const receitaMultas = d.transactions.filter(t=>t.categoria==="Multas/Mora").reduce((s,t)=>s+t.valor,0);
-
+ 
   // projeção
   let p30=0, p60=0;
   carteiraAtiva.forEach(l=>l.parcelas.forEach(p=>{
@@ -839,23 +979,23 @@ function renderDashboard(){
     if(dd>=0 && dd<=30) p30 += p.valorTotal;
     else if(dd>30 && dd<=60) p60 += p.valorTotal;
   }));
-
+ 
   // setor
   const setorMap = {};
   d.clients.forEach(c=>{ const s=c.ramo||"Outro"; setorMap[s]=(setorMap[s]||0)+1; });
   const setorItems = Object.entries(setorMap).map(([label,value])=>({label,value}));
-
+ 
   // risco
   const riscoMap = {A:0,B:0,C:0,D:0,E:0};
   d.clients.forEach(c=>{ if(c.faixaRisco) riscoMap[c.faixaRisco]++; });
   const riscoItems = Object.entries(riscoMap).map(([label,value])=>({label,value,color:FAIXA_COLOR[label]}));
-
+ 
   // evolução 6 meses
   const months = [];
   for(let i=5;i>=0;i--){ const dt=addMonths(now,-i); months.push({key:dt.getFullYear()+"-"+dt.getMonth(), label:dt.toLocaleDateString("pt-PT",{month:"short"})}); }
   const desembS = months.map(m=>d.loans.filter(l=>l.dataDesembolso && (new Date(l.dataDesembolso).getFullYear()+"-"+new Date(l.dataDesembolso).getMonth())===m.key).reduce((s,l)=>s+l.valor,0));
   const amortS = months.map(m=>d.transactions.filter(t=>t.categoria==="Amortização de Crédito" && (new Date(t.data).getFullYear()+"-"+new Date(t.data).getMonth())===m.key).reduce((s,t)=>s+t.valor,0));
-
+ 
   // avisos
   let avisos=[];
   carteiraAtiva.forEach(l=>{
@@ -868,7 +1008,7 @@ function renderDashboard(){
   });
   avisos.sort((a,b)=>new Date(a.vencimento)-new Date(b.vencimento));
   avisos = avisos.slice(0,8);
-
+ 
   const avisosHtml = avisos.length===0 ? emptyState("check","Sem parcelas próximas de vencer","Tudo em dia nos próximos 5 dias.") :
     '<div style="display:flex;flex-direction:column;max-height:280px;overflow-y:auto;">'+avisos.map(a=>{
       const wa = a.telefone ? 'https://wa.me/258'+a.telefone.replace(/\D/g,"")+'?text='+encodeURIComponent('Olá '+a.cliente+', a TAMBIRANY MICROCRÉDITO informa que a parcela #'+a.numero+' no valor de '+formatMT(a.valor)+' vence em '+formatDate(a.vencimento)+'. Por favor regularize via M-Pesa/e-Mola.') : "";
@@ -880,7 +1020,7 @@ function renderDashboard(){
         (wa ? '<a href="'+wa+'" target="_blank" rel="noreferrer" class="btn-icon" style="background:var(--emerald-soft);color:var(--emerald-2);" title="Enviar aviso via WhatsApp">'+Icon("whatsapp",15)+'</a>' : '')+
         '</div></div>';
     }).join("")+'</div>';
-
+ 
   return ''+
   '<div style="display:flex;flex-direction:column;gap:22px;">'+
     '<div class="grid g-4">'+
@@ -905,7 +1045,7 @@ function renderDashboard(){
     '</div>'+
   '</div>';
 }
-
+ 
 function statCard(label, value, icon, tone, sub){
   return '<div class="stat-card tone-'+tone+'"><span class="stat-icon">'+Icon(icon,26)+'</span>'+
     '<span class="stat-label">'+esc(label)+'</span>'+
@@ -913,7 +1053,7 @@ function statCard(label, value, icon, tone, sub){
     (sub?'<span class="stat-sub">'+esc(sub)+'</span>':'')+
   '</div>';
 }
-
+ 
 /* ================= CLIENTES ================= */
 function emptyClient(){
   return {
@@ -924,12 +1064,12 @@ function emptyClient(){
   };
 }
 Object.assign(St.ui, { clientModalOpen:false, clientDraft:emptyClient(), clientTab:0, clientViewId:null, clientQuery:"" });
-
+ 
 function renderClientes(){
   const q = (St.ui.clientQuery||"").toLowerCase();
   const list = St.data.clients.filter(c=>c.nome.toLowerCase().includes(q) || c.numDoc.toLowerCase().includes(q));
   const canEdit = can("client.edit");
-
+ 
   const rows = list.length===0 ? '<tr><td colspan="6">'+emptyState("users","Nenhum cliente encontrado","Registe o primeiro cliente para começar a atribuir crédito.")+'</td></tr>' :
     list.map(c=>{
       const tone = c.faixaRisco==="A"?"emerald":c.faixaRisco==="E"?"rose":"amber";
@@ -947,7 +1087,7 @@ function renderClientes(){
           (canEdit?'<button class="btn-icon danger" title="Remover" onclick="App.removeClient(\''+c.id+'\')">'+Icon("trash",16)+'</button>':'')+
         '</div></td></tr>';
     }).join("");
-
+ 
   return ''+
   '<div style="display:flex;flex-direction:column;gap:18px;">'+
     '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">'+
@@ -964,16 +1104,16 @@ function renderClientes(){
   '</div>'+
   renderClientModal()+renderClientViewModal();
 }
-
+ 
 const CLIENT_TABS = ["Dados Pessoais","Morada","Trabalho e Negócio","Fiador & Garantias"];
-
+ 
 function renderClientModal(){
   if(!St.ui.clientModalOpen) return "";
   const f = St.ui.clientDraft;
   const tab = St.ui.clientTab;
   const sp = calcularScore(f);
   const tabsHtml = CLIENT_TABS.map((t,i)=>'<button class="tab-btn'+(tab===i?" active":"")+'" onclick="App.setClientTab('+i+')">'+t+'</button>').join("");
-
+ 
   let body = "";
   if(tab===0){
     body = '<div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">'+
@@ -1026,7 +1166,7 @@ function renderClientModal(){
       field("Garantias (bens móveis/imóveis)", '<textarea class="input" rows="3" oninput="App.setClientField(\'garantias\',this.value)" placeholder="Descreva detalhadamente os bens dados em garantia…">'+esc(f.garantias)+'</textarea>', true)+
     '</div>';
   }
-
+ 
   return '<div class="modal-overlay" onclick="if(event.target===this)App.closeClientModal()"><div class="modal wide">'+
     '<div class="modal-head"><h3>'+(f.id?"Editar Cliente":"Novo Cliente")+'</h3><button class="modal-close" onclick="App.closeClientModal()">'+Icon("x",18)+'</button></div>'+
     '<div class="modal-body">'+
@@ -1040,18 +1180,18 @@ function renderClientModal(){
     '</div>'+
   '</div></div>';
 }
-
+ 
 function scorePreviewInner(sp){
   const tone = sp.faixa==="A"?"emerald":sp.faixa==="E"?"rose":"amber";
   return '<div class="hint">Pontuação estimada em tempo real</div>'+
     '<div style="display:flex;align-items:center;gap:12px;">'+badge("Faixa "+sp.faixa+" · "+sp.score+" pts", tone)+
     '<span style="font-weight:700;font-size:13px;color:var(--slate-700);">Limite: '+formatMT(sp.limiteRecomendado)+'</span></div>';
 }
-
+ 
 function selectHtml(options, value, onchange){
   return '<select class="input" onchange="'+onchange+'">'+options.map(o=>'<option value="'+esc(o)+'"'+(o===value?" selected":"")+'>'+esc(o)+'</option>').join("")+'</select>';
 }
-
+ 
 /* ---- avatar / foto do cliente ---- */
 function initialsOf(nome){
   return (nome||"").trim().split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0].toUpperCase()).join("");
@@ -1098,7 +1238,7 @@ function resizeImageFile(file, maxDim, quality, callback){
   reader.onerror = function(){ alert("Não foi possível ler o ficheiro."); };
   reader.readAsDataURL(file);
 }
-
+ 
 function renderClientViewModal(){
   const id = St.ui.clientViewId;
   if(!id) return "";
@@ -1126,19 +1266,19 @@ function renderClientViewModal(){
     '</div>'+
   '</div></div>';
 }
-
+ 
 /* ================= CRÉDITOS ================= */
 function emptySim(){ return { clientId:"", valor:20000, taxaMensal:TAXA_PADRAO, prazoMeses:3, sistema:"PRICE" }; }
 Object.assign(St.ui, {
   creditModalOpen:false, sim:emptySim(),
   contractLoanId:null, disburseLoanId:null, disburseAccount:null,
 });
-
+ 
 function renderCreditos(){
   const d = St.data;
   const rows = d.loans.map(l=>({...l, client:d.clients.find(c=>c.id===l.clientId)}));
   const canManage = isAdmin();
-
+ 
   const trs = rows.length===0 ? '<tr><td colspan="5">'+emptyState("file","Nenhum crédito registado","Simule e crie a primeira proposta de crédito.")+'</td></tr>' :
     rows.map(l=>{
       let actions = '<button class="btn-icon" title="Ver contrato/cronograma" onclick="App.viewContract(\''+l.id+'\')">'+Icon("eye",16)+'</button>';
@@ -1153,7 +1293,7 @@ function renderCreditos(){
         '<td><div style="display:flex;justify-content:flex-end;gap:4px;flex-wrap:wrap;">'+actions+'</div></td>'+
       '</tr>';
     }).join("");
-
+ 
   return ''+
   '<div style="display:flex;flex-direction:column;gap:18px;">'+
     '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">'+
@@ -1166,18 +1306,18 @@ function renderCreditos(){
   '</div>'+
   renderSimModal()+renderContractModal()+renderDisburseModal();
 }
-
+ 
 function simSchedule(){
   const s = St.ui.sim;
   return generateSchedule({principal:Number(s.valor)||0, taxaMensal:Number(s.taxaMensal)||0, prazoMeses:Number(s.prazoMeses)||1, sistema:s.sistema});
 }
-
+ 
 function renderSimModal(){
   if(!St.ui.creditModalOpen) return "";
   const s = St.ui.sim;
   const d = St.data;
   const clientOptions = '<option value="">Selecione um cliente…</option>'+d.clients.map(c=>'<option value="'+c.id+'"'+(c.id===s.clientId?" selected":"")+'>'+esc(c.nome)+' (Faixa '+c.faixaRisco+', limite '+formatMT(c.limiteRecomendado)+')</option>').join("");
-
+ 
   return '<div class="modal-overlay" onclick="if(event.target===this)App.closeSimModal()"><div class="modal wide">'+
     '<div class="modal-head"><h3>Simulador de Crédito</h3><button class="modal-close" onclick="App.closeSimModal()">'+Icon("x",18)+'</button></div>'+
     '<div class="modal-body">'+
@@ -1200,7 +1340,7 @@ function renderSimModal(){
     '</div>'+
   '</div></div>';
 }
-
+ 
 function simScheduleHtml(){
   const sched = simSchedule();
   const total = sched.reduce((s,p)=>s+p.valorTotal,0);
@@ -1215,7 +1355,7 @@ function simScheduleHtml(){
       '<thead><tr><th>#</th><th>Vencimento</th><th style="text-align:right;">Principal</th><th style="text-align:right;">Juros</th><th style="text-align:right;">Total</th></tr></thead>'+
       '<tbody>'+trs+'</tbody></table></div></div>';
 }
-
+ 
 function buildContratoHtml(loan, client){
   if(!client) return "<p>Cliente não encontrado.</p>";
   const total = loan.parcelas && loan.parcelas.length ? loan.parcelas.reduce((s,p)=>s+p.valorTotal,0) : loan.valor*(1+(loan.taxaMensal/100)*loan.prazoMeses);
@@ -1223,7 +1363,7 @@ function buildContratoHtml(loan, client){
     '<td style="text-align:right;" class="mono">'+formatMT(p.valorTotal)+'</td>'+
     '<td>'+badge(p.pago?"Pago":"Pendente", p.pago?"emerald":"amber")+'</td></tr>').join("");
   const numContrato = (loan.id||"SIMULACAO").toUpperCase();
-
+ 
   return '<div class="doc-letterhead">'+
       '<div class="capulana-strip" style="margin-bottom:10px;"></div>'+
       '<div class="doc-inst">'+INSTITUICAO_FULL+'</div>'+
@@ -1256,7 +1396,7 @@ function buildContratoHtml(loan, client){
       (client.fiadorNome ? '<div class="sig-col"><div class="sig-line"></div><div class="sig-name">'+esc(client.fiadorNome)+'</div><div class="sig-role">Fiador / Avalista</div></div>' : '')+
     '</div>';
 }
-
+ 
 function renderContractModal(){
   const id = St.ui.contractLoanId;
   if(!id) return "";
@@ -1271,7 +1411,7 @@ function renderContractModal(){
   const client = St.data.clients.find(c=>c.id===loan.clientId);
   return contractModalShell(buildContratoHtml(loan, client), false);
 }
-
+ 
 function contractModalShell(innerHtml, isPreview){
   return '<div class="modal-overlay" onclick="if(event.target===this)App.closeContract()"><div class="modal wide">'+
     '<div class="modal-head"><h3>'+(isPreview?"Pré-visualização do Contrato":"Contrato de Mútuo Financeiro")+'</h3><button class="modal-close" onclick="App.closeContract()">'+Icon("x",18)+'</button></div>'+
@@ -1280,7 +1420,7 @@ function contractModalShell(innerHtml, isPreview){
     '</div>'+
   '</div></div>';
 }
-
+ 
 function renderDisburseModal(){
   const id = St.ui.disburseLoanId;
   if(!id) return "";
@@ -1297,17 +1437,17 @@ function renderDisburseModal(){
     '</div>'+
   '</div></div>';
 }
-
+ 
 /* ================= PAGAMENTOS ================= */
 Object.assign(St.ui, { paySelectedLoanId:"", payQuery:"", payValor:"", receiptData:null });
-
+ 
 function renderPagamentos(){
   const d = St.data;
   const q = (St.ui.payQuery||"").toLowerCase();
   const active = d.loans.filter(l=>l.status==="ATIVO"||l.status==="INADIMPLENTE")
     .map(l=>({...l, client:d.clients.find(c=>c.id===l.clientId)}))
     .filter(l=>l.client && l.client.nome.toLowerCase().includes(q));
-
+ 
   const listHtml = active.length===0 ? emptyState("wallet","Sem créditos ativos") :
     active.map(l=>{
       const pend = l.parcelas.find(p=>!p.pago);
@@ -1318,13 +1458,13 @@ function renderPagamentos(){
         '<span class="mono" style="font-weight:700;color:var(--slate-700);">'+(pend?formatMT(pend.valorTotal):"—")+'</span>'+
       '</button>';
     }).join("");
-
+ 
   const loan = d.loans.find(l=>l.id===St.ui.paySelectedLoanId);
   const client = loan ? d.clients.find(c=>c.id===loan.clientId) : null;
   const nextP = loan ? loan.parcelas.find(p=>!p.pago) : null;
   const overdueDays = nextP ? Math.max(0, daysBetween(nextP.vencimento, new Date())) : 0;
   const multa = nextP ? nextP.valorTotal*MULTA_DIARIA*overdueDays : 0;
-
+ 
   let rightPanel;
   if(!loan) rightPanel = emptyState("receipt","Selecione um crédito à esquerda");
   else if(!nextP) rightPanel = emptyState("check","Crédito já liquidado");
@@ -1341,7 +1481,7 @@ function renderPagamentos(){
       '<button class="btn btn-emerald" onclick="App.registerPayment()">'+Icon("receipt",16)+' Confirmar e Emitir Recibo</button>'+
     '</div>';
   }
-
+ 
   return ''+
   '<div style="display:flex;flex-direction:column;gap:18px;">'+
     '<div><h1 class="page-title">Amortizações, Cobrança & Recibos</h1><div class="page-desc">Registe pagamentos de parcelas e emita recibos instantâneos.</div></div>'+
@@ -1357,9 +1497,9 @@ function renderPagamentos(){
   '</div>'+
   renderReceiptModal();
 }
-
+ 
 function rowKV(k,v){ return '<div style="display:flex;justify-content:space-between;"><span style="color:var(--slate-500);">'+k+'</span><span style="font-weight:700;">'+v+'</span></div>'; }
-
+ 
 function renderReceiptModal(){
   const r = St.ui.receiptData;
   if(!r) return "";
@@ -1371,7 +1511,7 @@ function renderReceiptModal(){
     '</div>'+
   '</div></div>';
 }
-
+ 
 function buildReciboHtml(r){
   return '<div class="doc-letterhead">'+
       '<div class="capulana-strip" style="margin-bottom:10px;"></div>'+
@@ -1392,26 +1532,26 @@ function buildReciboHtml(r){
     '<div style="display:flex;justify-content:space-between;font-size:11px;color:var(--slate-400);margin-top:10px;">'+
       '<span>Operador: '+esc(r.operador)+'</span><span>Carimbo Digital '+Icon("check",12)+'</span></div>';
 }
-
+ 
 /* ================= TESOURARIA ================= */
 Object.assign(St.ui, {
   tesModal:null, tesFiltro:"todas",
   tesForm:{ conta:CONTAS_INICIAIS[0].id, contaDestino:CONTAS_INICIAIS[1].id, valor:"", categoria:CATEGORIAS_DESPESA[0], descricao:"" },
 });
-
+ 
 function accIcon(t){ return t==="banco"?"bank":t==="movel"?"phone":"wallet"; }
-
+ 
 function renderTesouraria(){
   const d = St.data;
   const total = d.accounts.reduce((s,a)=>s+a.saldo,0);
   const canManage = isAdmin();
-
+ 
   const accCards = d.accounts.map(a=>'<div class="card" style="padding:14px;display:flex;align-items:center;gap:11px;">'+
     '<div style="width:40px;height:40px;border-radius:9px;background:var(--slate-100);display:flex;align-items:center;justify-content:center;color:var(--slate-500);flex-shrink:0;">'+Icon(accIcon(a.tipoIcon),18)+'</div>'+
     '<div style="min-width:0;"><div style="font-weight:700;font-size:12.5px;color:var(--slate-800);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">'+esc(a.nome)+'</div>'+
     '<div class="cell-sub">'+esc(a.tipo)+'</div><div style="font-weight:700;" class="mono">'+formatMT(a.saldo)+'</div></div>'+
   '</div>').join("");
-
+ 
   const filteredTx = d.transactions.filter(t=>St.ui.tesFiltro==="todas"||t.conta===St.ui.tesFiltro);
   const txRows = filteredTx.length===0 ? '<tr><td colspan="5">'+emptyState("bank","Sem movimentos registados")+'</td></tr>' :
     filteredTx.slice(0,200).map(t=>{
@@ -1421,9 +1561,9 @@ function renderTesouraria(){
         '<td style="color:var(--slate-500);max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">'+esc(t.descricao)+'</td>'+
         '<td style="text-align:right;font-weight:700;white-space:nowrap;color:'+(t.tipo==="entrada"?"var(--emerald-2)":"var(--rose)")+';" class="mono">'+(t.tipo==="entrada"?"+":"-")+formatMT(t.valor)+'</td></tr>';
     }).join("");
-
+ 
   const filtroOptions = '<option value="todas">Todas as contas</option>'+d.accounts.map(a=>'<option value="'+a.id+'"'+(St.ui.tesFiltro===a.id?" selected":"")+'>'+esc(a.nome)+'</option>').join("");
-
+ 
   return ''+
   '<div style="display:flex;flex-direction:column;gap:18px;">'+
     '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">'+
@@ -1450,14 +1590,14 @@ function renderTesouraria(){
   '</div>'+
   renderTesModal();
 }
-
+ 
 function renderTesModal(){
   const m = St.ui.tesModal;
   if(!m) return "";
   const f = St.ui.tesForm;
   const accOpts = St.data.accounts.map(a=>'<option value="'+a.id+'"'+(a.id===f.conta?" selected":"")+'>'+esc(a.nome)+' — '+formatMT(a.saldo)+'</option>').join("");
   const accOptsDest = St.data.accounts.map(a=>'<option value="'+a.id+'"'+(a.id===f.contaDestino?" selected":"")+'>'+esc(a.nome)+'</option>').join("");
-
+ 
   let title, body, action, btnClass, btnLabel;
   if(m==="despesa"){
     title="Lançar Despesa Operacional";
@@ -1479,7 +1619,7 @@ function renderTesModal(){
       field("Valor (MT)",'<input type="number" class="input" value="'+f.valor+'" oninput="App.setTesForm(\'valor\',this.value)">');
     action="App.submitTransferencia()"; btnClass="btn-primary"; btnLabel="Confirmar Transferência";
   }
-
+ 
   return '<div class="modal-overlay" onclick="if(event.target===this)App.closeTesModal()"><div class="modal">'+
     '<div class="modal-head"><h3>'+title+'</h3><button class="modal-close" onclick="App.closeTesModal()">'+Icon("x",18)+'</button></div>'+
     '<div class="modal-body"><div style="display:flex;flex-direction:column;gap:13px;">'+body+
@@ -1487,7 +1627,7 @@ function renderTesModal(){
     '</div></div>'+
   '</div></div>';
 }
-
+ 
 /* ================= RELATÓRIOS ================= */
 function renderRelatorios(){
   const d = St.data;
@@ -1496,7 +1636,7 @@ function renderRelatorios(){
   const receita = d.transactions.filter(t=>["Juros de Crédito","Multas/Mora"].includes(t.categoria)).reduce((s,t)=>s+t.valor,0);
   const despesas = d.transactions.filter(t=>CATEGORIAS_DESPESA.includes(t.categoria)).reduce((s,t)=>s+t.valor,0);
   const inad = d.loans.filter(l=>l.status==="INADIMPLENTE").length;
-
+ 
   return ''+
   '<div style="display:flex;flex-direction:column;gap:22px;">'+
     '<div><h1 class="page-title">Relatórios & Exportação</h1><div class="page-desc">Resumo executivo consolidado e exportação de dados.</div></div>'+
@@ -1534,7 +1674,7 @@ function exportCard(icon,title,desc,onclick){
     '<div style="font-weight:700;font-size:13px;color:var(--slate-800);margin-top:9px;">'+title+'</div>'+
     '<div class="hint" style="margin-top:2px;">'+desc+'</div></button>';
 }
-
+ 
 /* ================= AUDITORIA ================= */
 Object.assign(St.ui, { auditQuery:"" });
 function renderAuditoria(){
@@ -1558,7 +1698,7 @@ function renderAuditoria(){
       '<tbody>'+rows+'</tbody></table></div></div>'+
   '</div>';
 }
-
+ 
 /* ================= HELPER: RE-RENDER PRESERVANDO FOCO ================= */
 function rerenderKeepFocus(inputId){
   const el = document.getElementById(inputId);
@@ -1567,10 +1707,10 @@ function rerenderKeepFocus(inputId){
   const el2 = document.getElementById(inputId);
   if(el2){ el2.focus(); if(pos!==null){ try{ el2.setSelectionRange(pos,pos); }catch(e){} } }
 }
-
+ 
 /* ================= APP: AÇÕES ================= */
 const App = {
-
+ 
   /* --- login --- */
   pickUser(id){ St.ui.loginSelected = id; St.ui.loginError=""; render(); const p=document.getElementById("loginPassword"); if(p) p.focus(); },
   doLogin(){
@@ -1589,7 +1729,12 @@ const App = {
     St.session = null; St.ui.page="dashboard";
     render();
   },
-
+  async syncNow(){
+    St.syncing = true; renderSyncPill();
+    await pullRemoteData(true);
+    St.syncing = false; renderSyncPill();
+  },
+ 
   /* --- navegação --- */
   toggleSidebar(open){ St.ui.sidebarOpen = open; render(); },
   goTo(page){
@@ -1602,7 +1747,7 @@ const App = {
     St.ui.creditModalOpen = true; St.ui.clientViewId=null;
     render();
   },
-
+ 
   /* --- clientes --- */
   setClientQuery(v){ St.ui.clientQuery=v; rerenderKeepFocus("clientQueryInput"); },
   newClient(){ if(!can("client.edit")) return; St.ui.clientDraft=emptyClient(); St.ui.clientTab=0; St.ui.clientModalOpen=true; renderPage(); },
@@ -1662,7 +1807,7 @@ const App = {
   },
   viewClient(id){ St.ui.clientViewId=id; renderPage(); },
   closeClientView(){ St.ui.clientViewId=null; renderPage(); },
-
+ 
   /* --- créditos --- */
   newSim(){ if(!can("loan.simulate")) return; St.ui.sim=emptySim(); St.ui.creditModalOpen=true; renderPage(); },
   closeSimModal(){ St.ui.creditModalOpen=false; renderPage(); },
@@ -1733,7 +1878,7 @@ const App = {
     logAction("Cancelamento de Proposta", id);
     renderPage();
   },
-
+ 
   /* --- pagamentos --- */
   selectPayLoan(id){ St.ui.paySelectedLoanId=id; St.ui.payValor=""; renderPage(); },
   setPayQuery(v){ St.ui.payQuery=v; rerenderKeepFocus("payQueryInput"); },
@@ -1750,7 +1895,7 @@ const App = {
     const account = St.data.accounts.find(a=>a.id===loan.contaDesembolso) || St.data.accounts[0];
     const code = genReceiptCode();
     let saldoRestante = 0;
-
+ 
     mutate(d=>{
       const l = d.loans.find(x=>x.id===loan.id);
       l.parcelas = l.parcelas.map(p=>{
@@ -1765,7 +1910,7 @@ const App = {
       d.transactions.unshift({ id:uid("tx"), data:new Date().toISOString(), tipo:"entrada", conta:account.id, categoria:"Juros de Crédito", valor:nextP.valorJuros, descricao:"Juros parcela #"+nextP.numero+" — "+(client?client.nome:""), loanId:loan.id });
       if(multa>0) d.transactions.unshift({ id:uid("tx"), data:new Date().toISOString(), tipo:"entrada", conta:account.id, categoria:"Multas/Mora", valor:multa, descricao:"Multa por atraso — "+(client?client.nome:""), loanId:loan.id });
     });
-
+ 
     logAction("Registo de Pagamento", (client?client.nome:"")+" — parcela #"+nextP.numero+" — "+formatMT(pago));
     St.ui.receiptData = { code, clientName: client?client.nome:"—", parcela: Object.assign({}, nextP, {valorPago:pago, multa}), data:new Date().toISOString(), operador: St.session.nome, saldoRestante, prazoMeses: loan.prazoMeses };
     St.ui.paySelectedLoanId=""; St.ui.payValor="";
@@ -1773,7 +1918,7 @@ const App = {
   },
   closeReceipt(){ St.ui.receiptData=null; renderPage(); },
   printReceipt(){ if(St.ui.receiptData) printHtml(buildReciboHtml(St.ui.receiptData)); },
-
+ 
   /* --- tesouraria --- */
   openTesModal(type){
     if(!isAdmin()) return;
@@ -1825,7 +1970,7 @@ const App = {
     const rows = filtered.map(t=>[formatDate(t.data), (d.accounts.find(a=>a.id===t.conta)||{}).nome||"", t.tipo, t.categoria, '"'+String(t.descricao).replace(/"/g,'""')+'"', t.valor.toFixed(2)].join(",")).join("\n");
     downloadCSV(header+rows, "extrato_tesouraria_tambirany.csv");
   },
-
+ 
   /* --- relatórios --- */
   exportClientesCSV(){
     const header="Nome,Documento,Telefone,Província,Ramo,Score,Faixa,Limite Recomendado\n";
@@ -1858,20 +2003,21 @@ const App = {
       '<p class="clause">Clientes registados: '+d.clients.length+' · Créditos: '+d.loans.length+' propostas ('+carteiraAtiva.length+' ativos) · Saldo total em tesouraria: '+formatMT(d.accounts.reduce((s,a)=>s+a.saldo,0))+'</p>';
     printHtml(html);
   },
-
+ 
   /* --- auditoria --- */
   setAuditQuery(v){ St.ui.auditQuery=v; rerenderKeepFocus("auditQueryInput"); },
 };
 window.App = App;
-
+ 
 /* ================= BOOT ================= */
 async function boot(){
   render(); // mostra loading
   await loadData();
   render();
+  startCloudSync();
 }
 boot();
-
+ 
 </script>
 </body>
 </html>
